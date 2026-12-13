@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.env*
+*.log
+*.pem
+*.key
+*.sqlite*
+*.db
+*backup*.json
+.DS_Store
+coverage/
+.vscode/
+.idea/
+release/
